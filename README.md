@@ -119,7 +119,7 @@
 
 <p align="center">
   <a href="https://naman200811.github.io/itachiiiiiiiiiiiiiiiiimaster/"><img src="./itachi.svg" width="32%" alt="Itachi"></a>
-  <a href="https://github.com/Meghamittal0920/Naruto-SageMode"><img src="./naruto-sagemode.svg" width="32%" alt="Naruto Sage Mode"></a>
+  <a href="https://naman200811.github.io/Naruto-SageMode-masterrrrrrrrr/"><img src="./naruto-sagemode.svg" width="32%" alt="Naruto Sage Mode"></a>
   <a href="https://github.com/Meghamittal0920/Zoro-King-of-hell"><img src="./zoro-king-of-hell.svg" width="32%" alt="Zoro, King of Hell"></a>
   <a href="https://github.com/Meghamittal0920/Minato"><img src="./minato.svg" width="32%" alt="Minato"></a>
   <a href="https://github.com/Meghamittal0920/Gojo"><img src="./gojo.svg" width="32%" alt="Gojo"></a>
