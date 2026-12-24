@@ -118,7 +118,7 @@
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,50:12372e,100:0b3a4a&height=70&section=header&text=More%20Projects&fontSize=26&fontColor=00ff9d" width="100%" alt="More Projects"></p>
 
 <p align="center">
-  <a href="https://github.com/Meghamittal0920/itachi"><img src="./itachi.svg" width="32%" alt="Itachi"></a>
+  <a href="https://naman200811.github.io/itachiiiiiiiiiiiiiiiiimaster/"><img src="./itachi.svg" width="32%" alt="Itachi"></a>
   <a href="https://github.com/Meghamittal0920/Naruto-SageMode"><img src="./naruto-sagemode.svg" width="32%" alt="Naruto Sage Mode"></a>
   <a href="https://github.com/Meghamittal0920/Zoro-King-of-hell"><img src="./zoro-king-of-hell.svg" width="32%" alt="Zoro, King of Hell"></a>
   <a href="https://github.com/Meghamittal0920/Minato"><img src="./minato.svg" width="32%" alt="Minato"></a>
