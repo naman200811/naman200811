@@ -124,12 +124,9 @@
   <a href="https://naman200811.github.io/Minato-masterr/"><img src="./minato.svg" width="32%" alt="Minato"></a>
   <a href="https://naman200811.github.io/Goku-master/"><img src="./gojo.svg" width="32%" alt="Gojo"></a>
   <a href="https://naman200811.github.io/Goku-master/"><img src="./one-piece-3d-website.svg" width="32%" alt="One Piece 3D"></a>
-  <a href="https://naman200811.github.io/Goku-master/><img src="./goku.svg" width="32%" alt="Goku"></a>
-  <a href="https://github.com/Meghamittal0920/JJK-Sakuna"><img src="./jjk-sakuna.svg" width="32%" alt="Sukuna"></a>
-  <a href="https://meghamittal0920.github.io/Megha-Deskfolio/"><img src="./megha-deskfolio.svg" width="32%" alt="Megha Deskfolio (live)"></a>
-  <a href="https://github.com/Meghamittal0920/solo-leveling-"><img src="./solo-leveling.svg" width="32%" alt="Solo Leveling: Arise"></a>
+  <a href="https://naman200811.github.io/Goku-master/"><img src="./goku.svg" width="32%" alt="Goku"></a>
+  <a href="https://naman200811.github.io/JJK-Sakuna-master/"><img src="./jjk-sakuna.svg" width="32%" alt="Sukuna"></a>
   <a href="https://naman200811.github.io/Madara/"><img src="./madara.svg" width="32%" alt="Madara"></a>
-  <a href="https://github.com/Meghamittal0920/pikachu"><img src="./pikachu.svg" width="32%" alt="Pikachu"></a>
 </p>
 
 
