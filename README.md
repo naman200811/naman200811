@@ -120,11 +120,11 @@
 <p align="center">
   <a href="https://naman200811.github.io/itachiiiiiiiiiiiiiiiiimaster/"><img src="./itachi.svg" width="32%" alt="Itachi"></a>
   <a href="https://naman200811.github.io/Naruto-SageMode-masterrrrrrrrr/"><img src="./naruto-sagemode.svg" width="32%" alt="Naruto Sage Mode"></a>
-  <a href="https://github.com/Meghamittal0920/Zoro-King-of-hell"><img src="./zoro-king-of-hell.svg" width="32%" alt="Zoro, King of Hell"></a>
+  <a href="https://naman200811.github.io/Goku-master/"><img src="./zoro-king-of-hell.svg" width="32%" alt="Zoro, King of Hell"></a>
   <a href="https://naman200811.github.io/Minato-masterr/"><img src="./minato.svg" width="32%" alt="Minato"></a>
-  <a href="https://github.com/Meghamittal0920/Gojo"><img src="./gojo.svg" width="32%" alt="Gojo"></a>
-  <a href="https://github.com/Meghamittal0920/One-Piece-3D-Website"><img src="./one-piece-3d-website.svg" width="32%" alt="One Piece 3D"></a>
-  <a href="https://github.com/Meghamittal0920/Goku"><img src="./goku.svg" width="32%" alt="Goku"></a>
+  <a href="https://naman200811.github.io/Goku-master/"><img src="./gojo.svg" width="32%" alt="Gojo"></a>
+  <a href="https://naman200811.github.io/Goku-master/"><img src="./one-piece-3d-website.svg" width="32%" alt="One Piece 3D"></a>
+  <a href="https://naman200811.github.io/Goku-master/><img src="./goku.svg" width="32%" alt="Goku"></a>
   <a href="https://github.com/Meghamittal0920/JJK-Sakuna"><img src="./jjk-sakuna.svg" width="32%" alt="Sukuna"></a>
   <a href="https://meghamittal0920.github.io/Megha-Deskfolio/"><img src="./megha-deskfolio.svg" width="32%" alt="Megha Deskfolio (live)"></a>
   <a href="https://github.com/Meghamittal0920/solo-leveling-"><img src="./solo-leveling.svg" width="32%" alt="Solo Leveling: Arise"></a>
