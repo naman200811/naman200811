@@ -128,11 +128,11 @@
   <a href="https://github.com/Meghamittal0920/JJK-Sakuna"><img src="./jjk-sakuna.svg" width="32%" alt="Sukuna"></a>
   <a href="https://meghamittal0920.github.io/Megha-Deskfolio/"><img src="./megha-deskfolio.svg" width="32%" alt="Megha Deskfolio (live)"></a>
   <a href="https://github.com/Meghamittal0920/solo-leveling-"><img src="./solo-leveling.svg" width="32%" alt="Solo Leveling: Arise"></a>
-  <a href="https://github.com/Meghamittal0920/Madara"><img src="./madara.svg" width="32%" alt="Madara"></a>
+  <a href="https://naman200811.github.io/Madara/"><img src="./madara.svg" width="32%" alt="Madara"></a>
   <a href="https://github.com/Meghamittal0920/pikachu"><img src="./pikachu.svg" width="32%" alt="Pikachu"></a>
 </p>
 
-<p align="center"><sub>Click a project to open it. <a href="https://github.com/Meghamittal0920?tab=repositories">See all 40 repos →</a></sub></p>
+
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,50:12372e,100:0b3a4a&height=70&section=header&text=%F0%9F%93%8A%20GitHub%20Activity&fontSize=26&fontColor=00ff9d" width="100%" alt="📊 GitHub Activity"></p>
 
